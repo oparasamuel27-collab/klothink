@@ -244,15 +244,19 @@
 
       .mini-cart {
         position: absolute;
-        right: 12px;
-        bottom: 12px;
-        width: 36px;
-        height: 36px;
-        border: none;
+        right: 14px;
+        bottom: 14px;
+        width: 32px;
+        height: 32px;
+        border: 1px solid rgba(17,17,17,.08);
         border-radius: 50%;
-        background: rgba(255,255,255,0.9);
-        box-shadow: 0 8px 18px rgba(17,17,17,0.08);
+        background: rgba(255,255,255,.84);
+        box-shadow: none;
         color: var(--text);
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+        cursor: pointer;
       }
 
       .product-info {
@@ -399,6 +403,7 @@
         .newsletter { flex-direction: column; }
       }
     </style>
+    <link rel="stylesheet" href="styles.css" />
   </head>
   <body>
     <div class="top-strip">Subscribe to our newsletter for latest collections</div>
@@ -622,4 +627,5 @@
       </div>
     </footer>
   </body>
+  <script src="script.js" defer></script>
 </html>
