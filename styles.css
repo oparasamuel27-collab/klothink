@@ -637,6 +637,23 @@ button {
   backdrop-filter: blur(6px);
 }
 
+.auth-card .promo-panel {
+  background: #fff;
+  border-color: rgba(17, 17, 17, 0.08);
+}
+
+.auth-card .promo-panel .eyebrow {
+  color: var(--muted);
+}
+
+.auth-card .promo-panel h2 {
+  color: var(--text);
+}
+
+.auth-card .promo-panel .promo-list {
+  color: var(--muted);
+}
+
 .eyebrow {
   margin: 0 0 10px;
   font-size: 0.68rem;
@@ -1789,14 +1806,13 @@ button {
 }
 
 .socials a {
-  width: 24px;
-  height: 24px;
+  width: 26px;
+  height: 26px;
   border-radius: 50%;
+  background: rgba(17, 17, 17, 0.04);
   display: inline-flex;
   align-items: center;
   justify-content: center;
-  background: rgba(17, 17, 17, 0.04);
-  color: var(--text);
   font-size: 0.72rem;
 }
 
